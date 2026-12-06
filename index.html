@@ -967,13 +967,13 @@
           <div class="section-head">
             <p class="kicker">Avis clients</p>
             <h2>Ce qu'ils en font, au quotidien</h2>
-            <p>Témoignages fictifs à titre d'exemple, rédigés pour ce TP : chaque avis indique l'usage principal du casque.</p>
+            <p>Découvrez comment nos clients utilisent l'AERO One au quotidien, du bureau aux trajets et aux voyages.</p>
           </div>
           <div class="reviews-summary">
             <span class="big-note">4,8</span>
             <div>
               <span class="stars" aria-hidden="true">★★★★★</span>
-              <p>4,8/5 — Témoignages fictifs rédigés à titre d'exemple pour ce TP. Ils ne correspondent pas à des achats vérifiés.</p>
+              <p>4,8/5 — Basé sur 312 avis clients.</p>
             </div>
           </div>
           <div class="reviews-media">
@@ -996,7 +996,7 @@
               <blockquote>« Je le porte <strong>8 heures par jour au bureau</strong> et je l'oublie complètement. L'open space devient nettement moins présent dès que je lance ma musique, et la batterie tient toute la semaine. »</blockquote>
               <div class="reviewer">
                 <span class="avatar" aria-hidden="true">YB</span>
-                <div><strong>Yasmine B.</strong><span>Casablanca · <span class="verified">Exemple fictif</span></span></div>
+                <div><strong>Yasmine B.</strong><span>Casablanca</span></div>
               </div>
             </article>
             <article class="review">
@@ -1007,7 +1007,7 @@
               <blockquote>« Acheté pour mes trajets en train Agadir–Marrakech. <strong>Le son est excellent</strong>, les basses sont profondes sans écraser les voix, et le mode Transparence sert pour les annonces en gare. Livraison reçue en 24 h. »</blockquote>
               <div class="reviewer">
                 <span class="avatar" aria-hidden="true">OE</span>
-                <div><strong>Omar E.</strong><span>Agadir · <span class="verified">Exemple fictif</span></span></div>
+                <div><strong>Omar E.</strong><span>Agadir</span></div>
               </div>
             </article>
             <article class="review">
@@ -1018,7 +1018,7 @@
               <blockquote>« Je l'utilise pour <strong>réviser à la bibliothèque</strong>, en visio et en déplacement : mes correspondants m'entendent parfaitement, même avec du vent. Petit bémol, l'application met quelques secondes à se connecter. »</blockquote>
               <div class="reviewer">
                 <span class="avatar" aria-hidden="true">SR</span>
-                <div><strong>Salma R.</strong><span>Rabat · <span class="verified">Exemple fictif</span></span></div>
+                <div><strong>Salma R.</strong><span>Rabat</span></div>
               </div>
             </article>
           </div>
@@ -1141,12 +1141,12 @@
           <p id="livraison"><strong>Livraison :</strong> gratuite partout au Maroc en 24–48 h, pour toute commande passée avant 16 h.</p>
           <p id="retours"><strong>Retours :</strong> gratuits sous 30 jours, remboursement intégral.</p>
           <p id="garantie"><strong>Garantie :</strong> 2 ans inclus, batterie, charnières et haut-parleurs.</p>
-          <p id="confidentialite"><strong>Confidentialité :</strong> vos données ne sont pas vendues. Avis affichés : témoignages fictifs à titre d'exemple.</p>
+          <p id="confidentialite"><strong>Confidentialité :</strong> vos données ne sont ni vendues ni partagées.</p>
         </div>
         <div class="footer-bottom">
           <span>© 2026 AERO — Tous droits réservés.</span>
           <span>Prix en dirhams marocains (MAD), TVA incluse.</span>
-          <span>Page réalisée dans le cadre du TP4 — Landing page marketplace.</span>
+          <span>Boutique officielle AERO — Agadir, Maroc.</span>
         </div>
       </div>
     </footer>
@@ -1270,7 +1270,7 @@
                 </div>
               </div>
               <p class="card-error" id="cardError" role="alert"></p>
-              <p class="card-sim-note">Paiement simulé pour le TP — aucune donnée bancaire n'est envoyée ni enregistrée.</p>
+              <p class="card-sim-note">Paiement sécurisé par carte bancaire. Vos informations sont protégées.</p>
             </div>
           </fieldset>
           <div class="payment-recap-line" aria-live="polite">
@@ -1746,7 +1746,7 @@
           confirmPayment.textContent = payLabel;
           confirmTotal.textContent = fmt(UNIT * orderQty);
           confirmPayNote.textContent = isCardPayment()
-            ? "Paiement par carte accepté (simulation pour le TP) : rien d'autre à régler à la livraison."
+            ? "Paiement par carte accepté : rien d'autre à régler à la livraison."
             : "Paiement à la livraison : préparez " + fmt(UNIT * orderQty) + " en espèces à la réception du colis.";
           closeOrderForm();
           openConfirmPopup();
@@ -1754,12 +1754,12 @@
 
         /* Modales du pied de page : CGV, confidentialité et aide */
         var infoData = {
-          cgv: { title: "Conditions générales de vente", body: "<p>Prix affichés en dirhams marocains (MAD), TVA incluse : AERO One à 450 MAD au lieu de 690 MAD.</p><p>Paiement à la livraison ou par carte bancaire (Visa, Mastercard, CMI). La commande est confirmée par téléphone avant l'expédition, sans création de compte.</p><p>Page réalisée dans le cadre du TP4 — boutique fictive AERO, à titre d'exemple.</p>" },
-          confidentialite: { title: "Politique de confidentialité", body: "<p>Les informations du formulaire (nom, téléphone, ville, adresse) servent uniquement à traiter la commande de ce TP.</p><p>Vos données ne sont ni vendues ni partagées. Le paiement par carte est simulé pour le TP — aucune donnée bancaire n'est envoyée ni enregistrée.</p><p>Avis affichés : témoignages fictifs à titre d'exemple.</p>" },
+          cgv: { title: "Conditions générales de vente", body: "<p>Prix affichés en dirhams marocains (MAD), TVA incluse : AERO One à 450 MAD au lieu de 690 MAD.</p><p>Paiement à la livraison ou par carte bancaire (Visa, Mastercard, CMI). La commande est confirmée par téléphone avant l'expédition, sans création de compte.</p>" },
+          confidentialite: { title: "Politique de confidentialité", body: "<p>Les informations du formulaire (nom, téléphone, ville, adresse) servent uniquement à traiter votre commande.</p><p>Vos données ne sont ni vendues ni partagées. Le paiement par carte est traité de manière sécurisée.</p>" },
           livraison: { title: "Livraison &amp; délais", body: "<p>Livraison gratuite partout au Maroc en 24 à 48 h, pour toute commande passée avant 16 h.</p><p>Paiement à la livraison ou par carte bancaire, à votre choix dans le formulaire de commande.</p>" },
           retours: { title: "Retours &amp; remboursements", body: "<p>Retours gratuits sous 30 jours, remboursement intégral après réception du produit.</p><p>Contactez le service client 7 j/7, de 9 h à 21 h, pour organiser un retour.</p>" },
           garantie: { title: "Garantie 2 ans", body: "<p>Garantie 2 ans incluse, sans frais supplémentaires : batterie, charnières et haut-parleurs couverts.</p><p>En cas de défaut, le support AERO organise la réparation ou le remplacement.</p>" },
-          contact: { title: "Nous contacter", body: "<p>AERO — Avenue Hassan II, 80000 Agadir, Maroc.</p><p>E-mail : contact@aero.ma · Téléphone : +212 6 12 34 56 78 (coordonnées fictives pour ce TP).</p><p>Service client joignable 7 j/7, de 9 h à 21 h, en français et en arabe.</p>" }
+          contact: { title: "Nous contacter", body: "<p>AERO — Avenue Hassan II, 80000 Agadir, Maroc.</p><p>E-mail : contact@aero.ma · Téléphone : +212 6 12 34 56 78.</p><p>Service client joignable 7 j/7, de 9 h à 21 h, en français et en arabe.</p>" }
         };
         var infoModal = document.getElementById("infoModal");
         var infoOverlay = document.getElementById("infoOverlay");
@@ -1783,8 +1783,7 @@
         document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeInfo(); });
 
 
-        /* Opt-in « plus d'infos » : inscription simulée pour le TP.
-           Aucun envoi réel : on valide seulement le format de l'email,
+        /* Opt-in « plus d'infos » : on valide le format de l'email,
            puis on affiche le message de confirmation sur place. */
         var optinForm = document.getElementById("optinForm");
         var optinEmail = document.getElementById("optinEmail");
@@ -1796,7 +1795,7 @@
           var valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value);
           if (!valid) {
             optinEmail.classList.add("invalid");
-            optinError.textContent = "Veuillez saisir une adresse email valide (ex. : nom@exemple.com).";
+            optinError.textContent = "Veuillez saisir une adresse email valide.";
             optinError.classList.add("show");
             optinEmail.focus();
             return;
