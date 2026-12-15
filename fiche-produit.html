@@ -20,7 +20,9 @@ header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:40}
 .logo .bag{color:#2f9bff;display:grid;place-items:center}
 .logo b{color:#2f9bff;font-weight:800}
 .search{flex:1;display:flex;background:#fff;border-radius:999px;overflow:hidden;max-width:640px;margin:auto}
-.search input{flex:1;border:none;outline:none;padding:11px 18px;font-size:15px;color:var(--ink);min-width:0}
+.search input{flex:1;border:none;outline:none;padding:11px 18px;font-size:15px;color:#12233f;background:#fff;-webkit-text-fill-color:#12233f;caret-color:#12233f;color-scheme:light;min-width:0}
+.search input:focus{background:#fff;color:#12233f;-webkit-text-fill-color:#12233f}
+.search input:-webkit-autofill,.search input:-webkit-autofill:focus{-webkit-text-fill-color:#12233f;-webkit-box-shadow:0 0 0 60px #fff inset;box-shadow:0 0 0 60px #fff inset;caret-color:#12233f}
 .search input::placeholder{color:#7a8799;opacity:1}
 .search button{padding:0 20px;color:var(--ink);display:grid;place-items:center;min-height:44px}
 .hicons{display:flex;gap:6px;margin-left:auto}
@@ -62,9 +64,12 @@ h1{font-size:42px;line-height:1.05;letter-spacing:-.5px;color:var(--navy)}
 .sw i{display:block;width:100%;height:100%;border-radius:50%}
 .sw.on{border-color:var(--navy);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--navy)}
 .cname{color:var(--mut);font-size:15px}
-.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
-.qty button{width:44px;height:46px;font-size:20px;color:var(--navy)}
-.qty input{width:52px;text-align:center;border:none;outline:none;font-size:17px;font-weight:600;color:var(--ink)}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;color-scheme:light}
+.qty button{width:44px;height:46px;font-size:20px;color:var(--navy);background:#fff}
+.qty input{width:52px;height:46px;text-align:center;border:none;outline:none;font-size:17px;font-weight:600;color:#12233f;background:#fff;-webkit-text-fill-color:#12233f;caret-color:#12233f;color-scheme:light;appearance:textfield;-moz-appearance:textfield}
+.qty input:focus,.qty input:active{background:#fff;color:#12233f;-webkit-text-fill-color:#12233f}
+.qty input:-webkit-autofill,.qty input:-webkit-autofill:focus{-webkit-text-fill-color:#12233f;-webkit-box-shadow:0 0 0 60px #fff inset;box-shadow:0 0 0 60px #fff inset;caret-color:#12233f}
+.qty input::-webkit-outer-spin-button,.qty input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .stock{color:var(--green);font-weight:700;display:flex;gap:6px;align-items:center;font-size:16px}
 .total{font-size:16px;color:var(--mut)}.total b{color:var(--navy);font-size:20px}
 .buy{display:flex;gap:14px;margin-top:20px}
@@ -121,10 +126,11 @@ footer .logo{color:#fff;font-size:22px}
 .sheet .sub2{color:var(--mut);margin-bottom:18px;font-size:15px}
 .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:18px}
 .f{margin-bottom:14px}.f label{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
-.f input,.f select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;color:#111827;background:#fff;outline:none;min-height:50px}
-.f input::placeholder{color:#6b7280;opacity:1}
-.f input:focus,.f select:focus{border-color:var(--blue)}
-.f input:-webkit-autofill{-webkit-text-fill-color:#111827;-webkit-box-shadow:0 0 0 60px #fff inset}
+.f input,.f select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;color:#111827;background:#fff;-webkit-text-fill-color:#111827;caret-color:#111827;color-scheme:light;outline:none;min-height:50px}
+.f input::placeholder{color:#6b7280;opacity:1;-webkit-text-fill-color:#6b7280}
+.f input:focus,.f select:focus{border-color:var(--blue);background:#fff;color:#111827;-webkit-text-fill-color:#111827}
+.f input:-webkit-autofill,.f input:-webkit-autofill:focus,.f select:-webkit-autofill,.f select:-webkit-autofill:focus{-webkit-text-fill-color:#111827;-webkit-box-shadow:0 0 0 60px #fff inset;box-shadow:0 0 0 60px #fff inset;caret-color:#111827}
+.f select option{background:#fff;color:#111827}
 .f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .err{color:var(--red);font-size:13.5px;margin-top:5px;display:none}
 .payopts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 14px}
